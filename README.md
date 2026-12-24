@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Maritime Fusion is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Maritime Fusion is a Y Combinator-backed energy startup developing a first-of-a-kind compact fusion reactor based on high-temperature superconductor (REBCO HTS) tokamak magnets for marine and off-grid applications. Its Yinsen system targets decarbonization of large vessels and remote islanded energy and defense installations, trading grid-scale power density for component lifetime, safety, and economic viability.
 
-**Areas:** Company
+**Areas:** Fusion · Energy · Marine · Decarbonization · Tokamak · HTS Magnets · Defense · Hardware · Y Combinator
 
 ## Maritime Fusion on APIs.io
 
@@ -86,29 +86,31 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://maritimefusion.com)
+- [Website](https://www.maritimefusion.com/)
+- [Blog](https://www.maritimefusion.com/blog)
+- [GitHub](https://github.com/maritime-fusion)
 
 ## API Evangelist rating
 
-**Kin Score 0.7** — minimal · rubric 0.42.1 · scored 2026-12-21
+**Kin Score 4.2** — minimal · rubric 0.43.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 2.3 |
 | Access clarity | 0.0 |
 
-**Agent readiness 1.1** — human-only
+**Agent readiness 4.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -137,8 +139,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Usage API | na |
 | MCP Registry Listing | na |
 | Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 2.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 1.9** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/maritime-fusion/](https://apis.io/providers/maritime-fusion/).
 
